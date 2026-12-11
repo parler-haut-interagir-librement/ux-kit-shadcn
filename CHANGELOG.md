@@ -6,6 +6,19 @@ All notable changes to `phil/ux-kit-shadcn` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.5.0-alpha - 2026-12-11
+
+### Security
+
+- Requires Symfony UX 3.9 (`symfony/ux-image`, `symfony/ux-toolkit`, `symfony/ux-twig-component`), for its hardening of
+  the requests the components answer; earlier versions are no longer accepted.
+
+### Added
+
+- As in the PHIL UX kit, each slide of a `Carousel` is named by its position, "2 of 5": `slideLabel` on `Carousel`,
+  `index`, `count` and `label` on `Carousel:Item`, the others named by `carousel_controller.js`, the same file as the
+  PHIL UX kit's.
+
 ## 0.4.0-alpha - 2026-12-08
 
 ### Added
